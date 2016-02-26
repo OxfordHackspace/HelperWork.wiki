@@ -1,7 +1,7 @@
 How to help out at the Oxford Hackspace
 =======================================
 
-*We have an [isssue tracker](https://github.com/OxfordHackspace/HelperWork/issues) which lists the jobs that need doing at the hackspace. This page will show you how you can find a task if you'd like to volunteer and how to update the issue as you progress and complete the task.*
+*We have an [issue tracker](https://github.com/OxfordHackspace/HelperWork/issues) which lists the jobs that need doing at the hackspace. This page will show you how you can find a task if you'd like to volunteer and how to update the issue as you progress and complete the task.*
 
 
 Finding a task
