@@ -26,11 +26,11 @@ Performing a task
 
 If you decide to perform a task please update the issue page to reflect that. Comment on the issue saying you're working on it, and assign the issue to yourself in the box on the right.
 
-![](https://github.com/OxfordHackspace/HelperWork/blob/master/demo_issue.png)
+![](https://github.com/OxfordHackspace/HelperWork/blob/d8e4b1515e5d13f6dee64ba8aca126119b2c2496/demo_issue.png)
 
 When you start working on the task apply the `in progress` label. To apply the label click on the cog icon next to the list of labels on the upper right (I'll  add an image soon), and select the `in progress` label to add. If the task is a prolonged one consider commenting with updates as you make progress.
 
-![](https://github.com/OxfordHackspace/HelperWork/blob/d8e4b1515e5d13f6dee64ba8aca126119b2c2496/demo_issue.png)
+![](https://github.com/OxfordHackspace/HelperWork/blob/master/demo_issue_update.png)
 
 Once you have completed the task leave a comment closing the issue. Your comment should explain what you did to complete the task. Post the comment using the `close issue` button, rather than the normal `comment` button. This will let people know the task is complete and will remove it from the default view of the issue tracker page. 
 
